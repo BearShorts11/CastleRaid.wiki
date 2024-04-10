@@ -1,3 +1,9 @@
+## General
+***
+Journal two, boy howdy. Not much to say in this entry seeing as this week has been a crunch due to some unforeseen circumstances in life and school BUT I think that by doing these top downs, which I will move them in their own entry later. So...Scroll down!
+
+***
+
 ## Top down maps 
 
 (DISCLAIMER: Will be updated as I progress)
