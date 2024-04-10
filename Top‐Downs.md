@@ -1,0 +1,13 @@
+Top down map (DISCLAIMER: Will be updated as I progress)
+***
+Main hall
+
+This area is not meant to be a combat area, it acts as a central area that players will loop back to after completing a side area to get a key for the throne room door, which will require two keys. Obviously, this area only acting as a hub would be pretty boring, so I decided to add a secret area that will be activated by pressing/shooting two buttons on pillars in the middle of the room.
+
+<img src="https://github.com/BearShorts11/CastleRaid/assets/125936085/e107a169-0f01-46f7-8b2d-8c5626806b8b" height="300">
+
+Training Yard
+
+This area, like the other side area, is meant to be a sort of combat wing, I divided it into multiple parts so you don't feel like you're fighting a huge horde all at once. The first area is the hall leading into the place for environmental storytelling sake, with a collapsed hall requiring you to go through a service hall. The second is a large square room with a center pool, full of pretty easy enemies, the second area is a breathing area with ammo and health (TO-DO: Decide on adding surprise enemy), the third is the climax of the wing where you battle a small horde of different kinds of enemies, then getting a key and unlocking the re-enter door into the Main Hall.
+
+<img src="https://github.com/BearShorts11/CastleRaid/assets/125936085/b444932d-5377-4394-991d-bc13584c2d95" height="300">
