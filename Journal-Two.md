@@ -1,4 +1,6 @@
-Top down map (DISCLAIMER: Will be updated as I progress)
+## Top down maps 
+
+(DISCLAIMER: Will be updated as I progress)
 ***
 Main hall
 
