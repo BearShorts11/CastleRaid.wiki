@@ -14,7 +14,7 @@ This area is not meant to be a combat area, it acts as a central area that playe
 
 
 <img src="https://github.com/BearShorts11/CastleRaid/assets/125936085/e107a169-0f01-46f7-8b2d-8c5626806b8b" height="300">
-
+***
 Training Yard
 
 This area, like the other side area, is meant to be a sort of combat wing, I divided it into multiple parts so you don't feel like you're fighting a huge horde all at once. The first area is the hall leading into the place for environmental storytelling sake, with a collapsed hall requiring you to go through a service hall. The second is a large square room with a center pool, full of pretty easy enemies, the second area is a breathing area with ammo and health (TO-DO: Decide on adding surprise enemy), the third is the climax of the wing where you battle a small horde of different kinds of enemies, then getting a key and unlocking the re-enter door into the Main Hall.
