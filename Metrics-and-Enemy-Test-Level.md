@@ -10,6 +10,11 @@ Doorway metrics and feeling
 * 128 W x 160 H - Too large
 * 96 W X 112 H - Perfect for door
 
+Hall
+* Short - 256 units 
+* Med - 512 Units
+* Long - ~640 units
+
 ## Enemy Tests
 
 ### Knight
